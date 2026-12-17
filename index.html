@@ -3,22 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>澶у鏁板鍔ㄧ敾璇剧▼</title>
-<meta http-equiv="refresh" content="0;url=%E7%8E%AF%E8%AE%BA%E5%8A%A8%E7%94%BB%E8%AF%BE%E7%A8%8B.html">
+<title>大学数学动画课程</title>
 <style>
-  html,body{height:100%}
-  body{margin:0;display:grid;place-items:center;background:#101418;color:#e8edf2;
-       font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;text-align:center}
-  h1{font-size:32px;margin:0 0 14px;letter-spacing:.02em}
-  p{color:#93a1af;margin:6px 0;font-size:15px}
-  a{color:#7ec8ff}
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px;
+       background:radial-gradient(circle at 50% 0%,#13213a,#070b16 60%);color:#e8eefc;
+       font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+  main{width:min(920px,100%)}
+  h1{font-size:clamp(28px,5vw,44px);margin:0 0 10px;letter-spacing:.04em}
+  .lead{color:#94a4c9;font-size:16px;line-height:1.7;margin:0 0 28px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  a.card{display:block;text-decoration:none;color:inherit;padding:22px 22px 20px;border:1px solid #2f4270;border-radius:16px;
+          background:linear-gradient(150deg,rgba(110,231,255,.09),rgba(255,255,255,.025));
+          transition:transform .18s,border-color .18s,background .18s}
+  a.card:hover{transform:translateY(-3px);border-color:#6ee7ff;
+          background:linear-gradient(150deg,rgba(110,231,255,.16),rgba(255,255,255,.04))}
+  .tag{display:inline-block;font-size:12px;letter-spacing:.14em;color:#6ee7ff;margin-bottom:10px}
+  h2{font-size:21px;line-height:1.4;margin:0 0 8px}
+  p{color:#94a4c9;font-size:14px;line-height:1.7;margin:0}
+  .meta{margin-top:14px;color:#6b7ba3;font-size:12px}
+  footer{margin-top:28px;color:#6b7ba3;font-size:12px;line-height:1.7}
 </style>
 </head>
 <body>
-  <div>
-    <h1>澶у鏁板鍔ㄧ敾璇剧▼</h1>
-    <p>姝ｅ湪鎵撳紑銆屾娊璞′唬鏁?路 绗笁绔?鐜€嶁€?/p>
-    <p>濡傛灉娌℃湁鑷姩璺宠浆锛岃鐐瑰嚮 <a href="%E7%8E%AF%E8%AE%BA%E5%8A%A8%E7%94%BB%E8%AF%BE%E7%A8%8B.html">鐜鍔ㄧ敾璇剧▼</a></p>
+<main>
+  <h1>大学数学动画课程</h1>
+  <p class="lead">以「分步推导 + 同步动画」的方式讲解大学数学。选择一门课程开始，页面内无需联网。</p>
+  <div class="grid">
+    <a class="card" href="代数学引论动画课程.html">
+      <span class="tag">抽象代数 · 第一至三章</span>
+      <h2>代数学引论</h2>
+      <p>从代数基本概念到群、环：31 节，155 幕分步动画，含 262 道随堂练习。</p>
+      <div class="meta">参考教材：聂灵沼、丁石孙《代数学引论》</div>
+    </a>
+    <a class="card" href="环论动画课程.html">
+      <span class="tag">抽象代数 · 第三章</span>
+      <h2>环论</h2>
+      <p>环与理想、同态定理、直和、素理想与极大理想、分式环、多项式环与多项式函数。</p>
+      <div class="meta">参考教材：聂灵沼、丁石孙《代数学引论》第三章</div>
+    </a>
   </div>
+  <footer>单文件 HTML，MathJax 已内联，可完全离线播放；直接点击卡片即可打开。</footer>
+</main>
 </body>
 </html>
